@@ -1,0 +1,2 @@
+# Parati
+Una carta 
